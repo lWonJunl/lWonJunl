@@ -6,7 +6,7 @@
 알고리즘과 데이터를 공부하며 웹 서비스 개발과 인공지능 탐구를 이어가고 있습니다.
 수업과 프로젝트에서 배운 내용을 코드로 확인하고, 실행·검토·수정한 과정을 GitHub에 기록합니다.
 
-[![Email](https://img.shields.io/badge/Email-dnjswns070307%40naver.com-2563EB?style=flat-square)](mailto:dnjswns070307@naver.com)
+[![Email](https://img.shields.io/badge/Email-dnjswns070307%40naver.com-2563EB?style=flat-square)](mailto:dnjswns070307@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-lWonJunl-181717?style=flat-square&logo=github)](https://github.com/lWonJunl)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-0F766E?style=flat-square)](https://wonjun-portfolio.vercel.app/)
 
