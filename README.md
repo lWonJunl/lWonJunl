@@ -39,7 +39,7 @@
 ## ✨ Activities
 
 - **[Apache Airflow 한국어 UI 번역 기여](https://github.com/apache/airflow/pull/76506)** *(2026.11)*<br>
-  한국어 UI 번역 파일 네 개를 보완한 PR #76506이 병합되었습니다.
+  한국어 UI 문구 4개를 추가한 PR #76506이 병합됐으며, 그중 3개가 [Apache Airflow 3.4.1 정식 릴리스](https://airflow.apache.org/announcements/)에 포함됐습니다. [릴리스 브랜치 변경 #77872](https://github.com/apache/airflow/pull/77872)
 
 - **제3회 미래융합인재 발굴 소프트웨어 챌린지** *(2026.10)*<br>
   Wi-Fi CSI와 로컬 AI로 낙상 의심 상황을 감지해 보호자에게 알리는 비촬영 생활안전 보조 시스템 **OnGuard**를 부캉이 팀에서 제안했습니다.
