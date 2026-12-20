@@ -12,7 +12,7 @@
 
 ## 🚀 Projects
 
-- **[글자필름](https://lwonjunl.github.io/geulja-film/)**<br>
+- **[글자필름](https://github.com/lWonJunl/geulja-film)**<br>
   사진과 영상을 글자 그림으로 변환하는 웹 앱. 브라우저에서 스타일과 색을 조절하고 이미지나 영상으로 저장할 수 있습니다.
 
 - **[오늘의 교수님은 뭘까용~?](https://wonjun-portfolio.vercel.app/projects/whos-that-professor/?lang=ko)**<br>
