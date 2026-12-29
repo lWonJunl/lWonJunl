@@ -13,7 +13,7 @@
 ## 🚀 Projects
 
 - **[글자필름](https://github.com/lWonJunl/geulja-film)**<br>
-  사진과 영상을 글자 그림으로 변환하는 웹 앱. 브라우저에서 스타일과 색을 조절하고 이미지나 영상으로 저장할 수 있습니다.
+  사진과 영상을 글자 그림으로 변환하는 웹 앱. 피사체와 배경을 다른 글자로 표현하고 원본 소리를 포함한 영상으로 저장할 수 있습니다. [첫선 제1회 콘텐츠 부문 출품작](https://cheotseon.com/expo/all?sort=new&booth=entry-my6ku9te-fow9f)
 
 - **[오늘의 교수님은 뭘까용~?](https://wonjun-portfolio.vercel.app/projects/whos-that-professor/?lang=ko)**<br>
   GPS 지도에서 교수님 캐릭터를 찾고 과목 문제를 풀어 수집하는 팀 학습 게임. 팀장으로 참여했습니다. (DevDay 기초트랙 최우수상)
